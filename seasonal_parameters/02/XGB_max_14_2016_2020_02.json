@@ -1,0 +1,1 @@
+{"target": 0.8767255070041883, "params": {"colsample_bylevel": 0.8195113017192326, "colsample_bynode": 0.5132732089476919, "colsample_bytree": 0.8598524727065278, "gamma": 70.52365288944483, "learning_rate": 0.03208813290440666, "min_child_weight": 2.8468464714186243, "n_estimators": 1379.7354004019433, "subsample": 0.6729672112709411}}
